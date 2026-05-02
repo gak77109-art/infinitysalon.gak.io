@@ -19,11 +19,11 @@
       --color-bg: #0A0A0A;
       --color-bg-elevated: #141414;
       --color-bg-card: rgba(20, 20, 20, 0.65);
-      --color-gold: #C9A84C;
-      --color-gold-light: #E8D5A3;
+      --color-gold: #D4AF37;
+      --color-gold-light: #D4AF37;
       --color-gold-dark: #A07D2E;
       --color-gold-subtle: rgba(201, 168, 76, 0.12);
-      --color-ivory: #F5F0E8;
+      --color-ivory: #FAF9F6;
       --color-white: #FFFFFF;
       --color-text-muted: #A8A096;
       --color-text-secondary: #C8C2B8;
@@ -96,7 +96,7 @@
     /* Hero Heading — Large, elegant, high impact */
     .hero-heading {
       font-family: 'Playfair Display', serif;
-      font-weight: 700;
+      font-weight: 600;
       font-size: clamp(var(--text-5xl), 7vw, var(--text-8xl));
       line-height: 1.08;
       letter-spacing: -0.02em;
